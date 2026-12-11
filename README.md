@@ -6,8 +6,6 @@ The plugin resolves the weather sound function using Address Library and checks 
 
 [Nexus Mods project](https://www.nexusmods.com/skyrimspecialedition/mods/202801)
 
-[Support EvilCreator on Patreon](https://www.patreon.com/cw/EvilCreator)
-
 ## Build
 
 1. Open an **x64 Native Tools Command Prompt for Visual Studio** with MSVC, the Windows SDK, and C++20 support. The release was built with MSVC 14.51.
